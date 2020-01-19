@@ -1,1 +1,3 @@
 `sbt assembly` is not working well with the current local soot lib setup...
+
+soot in maven has some compat problem with soot-infoflow on maven
